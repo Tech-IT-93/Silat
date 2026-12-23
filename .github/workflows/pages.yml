@@ -12,7 +12,7 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   deploy:
@@ -25,7 +25,14 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release download -R "$GITHUB_REPOSITORY" --pattern 'silat-web*.zip'
+          TAG="${{ github.event.release.tag_name }}"
+          [ -z "$TAG" ] && TAG=$(gh release view -R "$GITHUB_REPOSITORY" --json tagName --jq .tagName)
+          # انتظار رفع ملف الويب (قد يُنشر الإصدار قبل اكتمال رفع كل الملفات)
+          for i in $(seq 1 40); do
+            gh release download "$TAG" -R "$GITHUB_REPOSITORY" --pattern 'silat-web*.zip' --clobber && break
+            echo "بانتظار ملف الويب..."; sleep 30
+          done
+          ls silat-web*.zip
           mkdir site && cd site && unzip -q ../silat-web*.zip && ls | head
       - uses: actions/upload-pages-artifact@v3
         with:
