@@ -25,8 +25,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release download -R "$GITHUB_REPOSITORY" --pattern silat-web.zip
-          mkdir site && cd site && unzip -q ../silat-web.zip && ls | head
+          gh release download -R "$GITHUB_REPOSITORY" --pattern 'silat-web*.zip'
+          mkdir site && cd site && unzip -q ../silat-web*.zip && ls | head
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

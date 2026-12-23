@@ -24,14 +24,14 @@
 
 | الملف | لمن |
 |---|---|
-| `silat-android-arm64.apk` | معظم هواتف أندرويد الحديثة (الأنسب) |
-| `silat-android-arm32.apk` | الهواتف القديمة |
-| `silat-android-x86_64.apk` | المحاكيات وبعض الأجهزة اللوحية |
-| `silat-android-universal.apk` | نسخة جامعة تعمل على أي جهاز (أكبر حجماً) |
-| `silat-windows.zip` | ويندوز: فك الضغط وشغّل `silat.exe` |
+| `silat-android-arm64-…apk` | معظم هواتف أندرويد الحديثة (الأنسب) |
+| `silat-android-arm32-…apk` | الهواتف القديمة |
+| `silat-android-x86_64-…apk` | المحاكيات وبعض الأجهزة اللوحية |
+| `silat-android-universal-…apk` | نسخة جامعة تعمل على أي جهاز (أكبر حجماً) |
+| `silat-windows-…zip` | ويندوز: فك الضغط وشغّل `silat.exe` |
 | [نسخة الويب](https://tech-it-93.github.io/Silat/) | **آيفون** وأي متصفح: افتح الرابط في Safari ثم «مشاركة ← إضافة إلى الشاشة الرئيسية» |
 
-التحديثات تُثبَّت فوق التطبيق وتبقى البيانات. ابقَ على نوع الملف نفسه في كل تحديث: إن ثبّتّ نسخة arm64 فاستمر عليها.
+اسم كل ملف ينتهي برقم الإصدار، مثل `silat-android-arm64-1.4.3.apk`. التحديثات تُثبَّت فوق التطبيق وتبقى البيانات. ابقَ على نوع الملف نفسه في كل تحديث: إن ثبّتّ نسخة arm64 فاستمر عليها.
 
 ### ما يقدّمه التطبيق
 
@@ -66,14 +66,14 @@ The latest version is always on the **[Releases](../../releases/latest)** page. 
 
 | File | For |
 |---|---|
-| `silat-android-arm64.apk` | Most modern Android phones (recommended) |
-| `silat-android-arm32.apk` | Older phones |
-| `silat-android-x86_64.apk` | Emulators and some tablets |
-| `silat-android-universal.apk` | Universal build for any device (larger) |
-| `silat-windows.zip` | Windows: unzip and run `silat.exe` |
+| `silat-android-arm64-…apk` | Most modern Android phones (recommended) |
+| `silat-android-arm32-…apk` | Older phones |
+| `silat-android-x86_64-…apk` | Emulators and some tablets |
+| `silat-android-universal-…apk` | Universal build for any device (larger) |
+| `silat-windows-…zip` | Windows: unzip and run `silat.exe` |
 | [Web version](https://tech-it-93.github.io/Silat/) | **iPhone** and any browser: open the link in Safari, then Share → "Add to Home Screen" |
 
-Updates install on top of the app and keep your data. Stay with the same file type for every update: if you installed arm64, keep using arm64.
+Each file name ends with the version number, e.g. `silat-android-arm64-1.4.3.apk`. Updates install on top of the app and keep your data. Stay with the same file type for every update: if you installed arm64, keep using arm64.
 
 ### Features
 
